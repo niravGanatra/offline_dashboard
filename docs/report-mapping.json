@@ -1,0 +1,1625 @@
+{
+  "opd_footfall": {
+    "label": "OPD Footfall (billed consultations)",
+    "grain": "transaction",
+    "dateField": "billDate",
+    "key": [
+      "episode",
+      "itemCode",
+      "billDate",
+      "billTime",
+      "qty",
+      "status",
+      "amount",
+      "doctor"
+    ],
+    "title": "/opd\\s*foot\\s*fall/i",
+    "mustHave": [
+      "status"
+    ],
+    "fields": [
+      {
+        "key": "department",
+        "type": "dept",
+        "headers": [
+          "department"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "doctor",
+        "type": "doc",
+        "headers": [
+          "doctor"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "pid",
+        "type": "p",
+        "headers": [
+          "hospital no"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "qty",
+        "type": "n",
+        "headers": [
+          "qty"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "amount",
+        "type": "n",
+        "headers": [
+          "item amount"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "billDate",
+        "type": "d",
+        "headers": [
+          "bill date"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "billTime",
+        "type": "t",
+        "headers": [
+          "bill time"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "age",
+        "type": "age",
+        "headers": [
+          "age"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "sex",
+        "type": "s",
+        "headers": [
+          "sex"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "episode",
+        "type": "s",
+        "headers": [
+          "adm no",
+          "episode no"
+        ],
+        "flags": "RK"
+      },
+      {
+        "key": "admDate",
+        "type": "d",
+        "headers": [
+          "adm date"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "itemCode",
+        "type": "s",
+        "headers": [
+          "item code"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "itemName",
+        "type": "s",
+        "headers": [
+          "item name"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "visitType",
+        "type": "s",
+        "headers": [
+          "new/repeat/follow up",
+          "new repeat follow up"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "payor",
+        "type": "s",
+        "headers": [
+          "payor"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "pincode",
+        "type": "s",
+        "headers": [
+          "postal code",
+          "pincode"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "status",
+        "type": "s",
+        "headers": [
+          "status"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "discReason",
+        "type": "s",
+        "headers": [
+          "discontinued reason"
+        ],
+        "flags": ""
+      }
+    ]
+  },
+  "vc_footfall": {
+    "label": "Video Consult Footfall",
+    "grain": "transaction",
+    "dateField": "billDate",
+    "key": [
+      "episode",
+      "itemCode",
+      "billDate",
+      "billTime",
+      "qty",
+      "amount",
+      "doctor"
+    ],
+    "title": "/opd\\s*foot\\s*fall/i",
+    "mustNotHave": [
+      "status"
+    ],
+    "fields": [
+      {
+        "key": "department",
+        "type": "dept",
+        "headers": [
+          "department"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "doctor",
+        "type": "doc",
+        "headers": [
+          "doctor"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "pid",
+        "type": "p",
+        "headers": [
+          "hospital no"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "qty",
+        "type": "n",
+        "headers": [
+          "qty"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "amount",
+        "type": "n",
+        "headers": [
+          "item amount"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "billDate",
+        "type": "d",
+        "headers": [
+          "bill date"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "billTime",
+        "type": "t",
+        "headers": [
+          "bill time"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "age",
+        "type": "age",
+        "headers": [
+          "age"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "sex",
+        "type": "s",
+        "headers": [
+          "sex"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "episode",
+        "type": "s",
+        "headers": [
+          "adm no",
+          "episode no"
+        ],
+        "flags": "RK"
+      },
+      {
+        "key": "admDate",
+        "type": "d",
+        "headers": [
+          "adm date"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "itemCode",
+        "type": "s",
+        "headers": [
+          "item code"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "itemName",
+        "type": "s",
+        "headers": [
+          "item name"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "visitType",
+        "type": "s",
+        "headers": [
+          "new/repeat/follow up",
+          "new repeat follow up"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "payor",
+        "type": "s",
+        "headers": [
+          "payor"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "pincode",
+        "type": "s",
+        "headers": [
+          "postal code",
+          "pincode"
+        ],
+        "flags": ""
+      }
+    ]
+  },
+  "appointments": {
+    "label": "OP Appointments Summary",
+    "grain": "transaction",
+    "dateField": "appDate",
+    "key": [
+      "pid",
+      "doctor",
+      "appDate",
+      "appTime",
+      "bookedAt",
+      "cancelled"
+    ],
+    "title": null,
+    "fields": [
+      {
+        "key": "doctor",
+        "type": "doc",
+        "headers": [
+          "doctor name"
+        ],
+        "flags": "RK"
+      },
+      {
+        "key": "apptType",
+        "type": "s",
+        "headers": [
+          "walkin/appt",
+          "walkin appt"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "appDate",
+        "type": "d",
+        "headers": [
+          "app date"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "appTime",
+        "type": "t",
+        "headers": [
+          "app time"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "checkin",
+        "type": "dt",
+        "headers": [
+          "checkin time"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "consStart",
+        "type": "t",
+        "headers": [
+          "cons. start time",
+          "cons start time"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "tat",
+        "type": "n",
+        "headers": [
+          "tat"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "procedure",
+        "type": "s",
+        "headers": [
+          "procedure"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "pid",
+        "type": "p",
+        "headers": [
+          "reg no.",
+          "reg no"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "episode",
+        "type": "s",
+        "headers": [
+          "episode"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "cancelled",
+        "type": "s",
+        "headers": [
+          "cancelled"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "noShow",
+        "type": "s",
+        "headers": [
+          "no show"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "fee",
+        "type": "n",
+        "headers": [
+          "consultation fee"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "speciality",
+        "type": "dept",
+        "headers": [
+          "doctor speciality"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "age",
+        "type": "age",
+        "headers": [
+          "patient age"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "method",
+        "type": "s",
+        "headers": [
+          "method"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "source",
+        "type": "s",
+        "headers": [
+          "source"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "bookedAt",
+        "type": "dt",
+        "headers": [
+          "booked date and time"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "payor",
+        "type": "s",
+        "headers": [
+          "payor name"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "country",
+        "type": "s",
+        "headers": [
+          "country"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "sessionType",
+        "type": "s",
+        "headers": [
+          "session type"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "billFlag",
+        "type": "s",
+        "headers": [
+          "bill flag"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "cancelledDate",
+        "type": "d",
+        "headers": [
+          "cancelled date"
+        ],
+        "flags": ""
+      }
+    ]
+  },
+  "admission_all": {
+    "label": "Admission List – ALL registrations",
+    "grain": "transaction",
+    "dateField": "admDate",
+    "key": [
+      "episode"
+    ],
+    "title": "/admission\\s*list/i",
+    "fields": [
+      {
+        "key": "admDate",
+        "type": "d",
+        "headers": [
+          "admission date"
+        ],
+        "flags": "RK"
+      },
+      {
+        "key": "admTime",
+        "type": "t",
+        "headers": [
+          "admission time"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "pid",
+        "type": "p",
+        "headers": [
+          "hospital no"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "episode",
+        "type": "s",
+        "headers": [
+          "episode number",
+          "episode no"
+        ],
+        "flags": "RK"
+      },
+      {
+        "key": "age",
+        "type": "age",
+        "headers": [
+          "age"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "sex",
+        "type": "s",
+        "headers": [
+          "sex"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "city",
+        "type": "s",
+        "headers": [
+          "city"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "pincode",
+        "type": "s",
+        "headers": [
+          "pincode"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "doctor",
+        "type": "doc",
+        "headers": [
+          "admitting doctor"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "dept",
+        "type": "dept",
+        "headers": [
+          "admission department"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "bedType",
+        "type": "s",
+        "headers": [
+          "bed type"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "oldNew",
+        "type": "s",
+        "headers": [
+          "old/new",
+          "old new"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "payor",
+        "type": "s",
+        "headers": [
+          "payor"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "plan",
+        "type": "s",
+        "headers": [
+          "plan"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "regDate",
+        "type": "d",
+        "headers": [
+          "regdate"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "newlyReg",
+        "type": "s",
+        "headers": [
+          "newly registered"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "mipcSource",
+        "type": "s",
+        "headers": [
+          "mipcsource",
+          "mipc source"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "extRefDoctor",
+        "type": "s",
+        "headers": [
+          "external referral doctors"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "disDate",
+        "type": "d",
+        "headers": [
+          "discharge date"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "totalAmount",
+        "type": "n",
+        "headers": [
+          "total amount"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "language",
+        "type": "s",
+        "headers": [
+          "preferred language"
+        ],
+        "flags": ""
+      }
+    ]
+  },
+  "inpatient": {
+    "label": "Inpatient List (admissions)",
+    "grain": "snapshot",
+    "dateField": "admDate",
+    "key": [
+      "episode"
+    ],
+    "title": "/inpatient\\s*list/i",
+    "fields": [
+      {
+        "key": "episode",
+        "type": "s",
+        "headers": [
+          "episodeno",
+          "episode no"
+        ],
+        "flags": "RK"
+      },
+      {
+        "key": "pid",
+        "type": "p",
+        "headers": [
+          "hospitalno",
+          "hospital no"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "age",
+        "type": "age",
+        "headers": [
+          "age"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "sex",
+        "type": "s",
+        "headers": [
+          "sex"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "ward",
+        "type": "s",
+        "headers": [
+          "admission ward"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "bedCat",
+        "type": "s",
+        "headers": [
+          "admission bed category"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "admDate",
+        "type": "d",
+        "headers": [
+          "admissiondate",
+          "admission date"
+        ],
+        "flags": "RK"
+      },
+      {
+        "key": "admTime",
+        "type": "t",
+        "headers": [
+          "admissiontime",
+          "admission time"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "disDate",
+        "type": "d",
+        "headers": [
+          "dischargedate",
+          "discharge date"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "doctor",
+        "type": "doc",
+        "headers": [
+          "doctor"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "dept",
+        "type": "dept",
+        "headers": [
+          "department"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "estCost",
+        "type": "n",
+        "headers": [
+          "estimated cost"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "estLos",
+        "type": "n",
+        "headers": [
+          "estimated los"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "payor",
+        "type": "s",
+        "headers": [
+          "payor"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "payorType",
+        "type": "s",
+        "headers": [
+          "payor type"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "patientType",
+        "type": "s",
+        "headers": [
+          "patient type"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "patientCat",
+        "type": "s",
+        "headers": [
+          "patient category"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "surgMed",
+        "type": "s",
+        "headers": [
+          "surgical / medical",
+          "surgical medical"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "surgCode",
+        "type": "s",
+        "headers": [
+          "surgery code"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "surgName",
+        "type": "s",
+        "headers": [
+          "surgery name"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "toPay",
+        "type": "s",
+        "headers": [
+          "to pay"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "mipcSource",
+        "type": "s",
+        "headers": [
+          "mipc source"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "regHosp",
+        "type": "s",
+        "headers": [
+          "reg hosp"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "admReq",
+        "type": "s",
+        "headers": [
+          "admission request"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "upgraded",
+        "type": "s",
+        "headers": [
+          "upgraded patient"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "arrDate",
+        "type": "d",
+        "headers": [
+          "arrival date"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "arrTime",
+        "type": "t",
+        "headers": [
+          "arrival time"
+        ],
+        "flags": ""
+      }
+    ]
+  },
+  "discharge_list": {
+    "label": "Discharge List (in-patients)",
+    "grain": "snapshot",
+    "dateField": "disDate",
+    "key": [
+      "episode"
+    ],
+    "title": "/discharge\\s*list/i",
+    "fields": [
+      {
+        "key": "admDate",
+        "type": "d",
+        "headers": [
+          "admission date"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "disDate",
+        "type": "d",
+        "headers": [
+          "discharge date"
+        ],
+        "flags": "RK"
+      },
+      {
+        "key": "pid",
+        "type": "p",
+        "headers": [
+          "hospitalno",
+          "hospital no"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "episode",
+        "type": "s",
+        "headers": [
+          "episodeno",
+          "episode no"
+        ],
+        "flags": "RK"
+      },
+      {
+        "key": "payor",
+        "type": "s",
+        "headers": [
+          "payor name"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "age",
+        "type": "age",
+        "headers": [
+          "age"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "sex",
+        "type": "s",
+        "headers": [
+          "sex"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "city",
+        "type": "s",
+        "headers": [
+          "city"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "doctor",
+        "type": "doc",
+        "headers": [
+          "admissiondoctor",
+          "admission doctor"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "dept",
+        "type": "dept",
+        "headers": [
+          "admissiondepartment",
+          "admission department"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "ward",
+        "type": "s",
+        "headers": [
+          "ward/bedno",
+          "ward bed no"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "referredBy",
+        "type": "s",
+        "headers": [
+          "referred by"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "netAmount",
+        "type": "n",
+        "headers": [
+          "total net amount"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "refDoctor",
+        "type": "s",
+        "headers": [
+          "referral doctors"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "icdCode",
+        "type": "s",
+        "headers": [
+          "icd code"
+        ],
+        "flags": ""
+      }
+    ]
+  },
+  "discharge_bill": {
+    "label": "Discharge Report (IP billing, XLSX)",
+    "grain": "snapshot",
+    "dateField": "disDate",
+    "key": [
+      "episode",
+      "billNo"
+    ],
+    "title": "/discharge\\s*report/i",
+    "fields": [
+      {
+        "key": "episode",
+        "type": "s",
+        "headers": [
+          "episode no"
+        ],
+        "flags": "RK"
+      },
+      {
+        "key": "pid",
+        "type": "p",
+        "headers": [
+          "hospital no"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "age",
+        "type": "age",
+        "headers": [
+          "age"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "sex",
+        "type": "s",
+        "headers": [
+          "sex"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "admDoctor",
+        "type": "doc",
+        "headers": [
+          "admission doctor"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "admDept",
+        "type": "dept",
+        "headers": [
+          "admission department"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "admDate",
+        "type": "d",
+        "headers": [
+          "admission date"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "disDoctor",
+        "type": "doc",
+        "headers": [
+          "discharge doctor"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "disDept",
+        "type": "dept",
+        "headers": [
+          "discharge department"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "disDate",
+        "type": "d",
+        "headers": [
+          "discharge date"
+        ],
+        "flags": "RK"
+      },
+      {
+        "key": "billNo",
+        "type": "s",
+        "headers": [
+          "bill no"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "billDate",
+        "type": "d",
+        "headers": [
+          "bill date"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "totalBill",
+        "type": "n",
+        "headers": [
+          "total billamount",
+          "total bill amount"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "payorAmt",
+        "type": "n",
+        "headers": [
+          "payor amount"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "policyDisc",
+        "type": "n",
+        "headers": [
+          "policy discount"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "patientAmt",
+        "type": "n",
+        "headers": [
+          "patient amount"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "adhocDisc",
+        "type": "n",
+        "headers": [
+          "adhoc discount"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "netAmount",
+        "type": "n",
+        "headers": [
+          "net amount"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "payor",
+        "type": "s",
+        "headers": [
+          "payor"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "payorType",
+        "type": "s",
+        "headers": [
+          "payor type"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "bedDesc",
+        "type": "s",
+        "headers": [
+          "bed description"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "district",
+        "type": "s",
+        "headers": [
+          "district"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "state",
+        "type": "s",
+        "headers": [
+          "state"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "country",
+        "type": "s",
+        "headers": [
+          "country"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "billStatus",
+        "type": "s",
+        "headers": [
+          "bill status"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "los",
+        "type": "n",
+        "headers": [
+          "los"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "icuStay",
+        "type": "n",
+        "headers": [
+          "icu stay"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "wardStay",
+        "type": "n",
+        "headers": [
+          "ward stay"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "packageAmt",
+        "type": "n",
+        "headers": [
+          "package amt"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "nonPackageAmt",
+        "type": "n",
+        "headers": [
+          "non package amt"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "finDisDate",
+        "type": "d",
+        "headers": [
+          "financial discharge date"
+        ],
+        "flags": ""
+      }
+    ]
+  },
+  "revenue_service": {
+    "label": "Revenue – Service Wise",
+    "grain": "transaction",
+    "dateField": "billDate",
+    "key": [
+      "billNo",
+      "itemCode",
+      "qty",
+      "itemAmt",
+      "netAmount",
+      "execDoctor",
+      "orderDate",
+      "episode"
+    ],
+    "title": "/revenue\\s*service/i",
+    "fields": [
+      {
+        "key": "pid",
+        "type": "p",
+        "headers": [
+          "hospital no"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "episode",
+        "type": "s",
+        "headers": [
+          "episode no"
+        ],
+        "flags": "RK"
+      },
+      {
+        "key": "billNo",
+        "type": "s",
+        "headers": [
+          "bill no"
+        ],
+        "flags": "RK"
+      },
+      {
+        "key": "billDate",
+        "type": "d",
+        "headers": [
+          "bill dt",
+          "bill date"
+        ],
+        "flags": "RK"
+      },
+      {
+        "key": "billAmt",
+        "type": "n",
+        "headers": [
+          "bill amt"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "payor",
+        "type": "s",
+        "headers": [
+          "payor"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "admDate",
+        "type": "d",
+        "headers": [
+          "adm dt"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "disDate",
+        "type": "d",
+        "headers": [
+          "dis dt"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "bg",
+        "type": "s",
+        "headers": [
+          "bg"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "bsg",
+        "type": "s",
+        "headers": [
+          "bsg"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "itemCode",
+        "type": "s",
+        "headers": [
+          "item code"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "itemDesc",
+        "type": "s",
+        "headers": [
+          "desc"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "qty",
+        "type": "n",
+        "headers": [
+          "qty"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "itemAmt",
+        "type": "n",
+        "headers": [
+          "itm amt",
+          "item amt"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "discount",
+        "type": "n",
+        "headers": [
+          "discount"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "taxValue",
+        "type": "n",
+        "headers": [
+          "tax value"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "netAmount",
+        "type": "n",
+        "headers": [
+          "net amount"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "department",
+        "type": "dept",
+        "headers": [
+          "department"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "execDoctor",
+        "type": "doc",
+        "headers": [
+          "exec doctor"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "payorType",
+        "type": "s",
+        "headers": [
+          "payor type"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "admDoctor",
+        "type": "doc",
+        "headers": [
+          "adm doctor"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "mipcFlag",
+        "type": "s",
+        "headers": [
+          "mipc flag"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "serviceType",
+        "type": "s",
+        "headers": [
+          "service type"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "orderDate",
+        "type": "d",
+        "headers": [
+          "order date"
+        ],
+        "flags": ""
+      },
+      {
+        "key": "ward",
+        "type": "s",
+        "headers": [
+          "ward"
+        ],
+        "flags": ""
+      }
+    ]
+  },
+  "docwise": {
+    "label": "Doctor-wise OPD Summary (control totals)",
+    "grain": "summary",
+    "dateField": null,
+    "key": [
+      "doctor",
+      "dept"
+    ],
+    "title": "/doctor\\s*wise\\s*report/i",
+    "fields": [
+      {
+        "key": "doctor",
+        "type": "doc",
+        "headers": [
+          "doctor"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "dept",
+        "type": "dept",
+        "headers": [
+          "department"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "new",
+        "type": "n",
+        "headers": [
+          "new"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "repeat",
+        "type": "n",
+        "headers": [
+          "repeat"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "followUp",
+        "type": "n",
+        "headers": [
+          "follow-up",
+          "follow up"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "vc",
+        "type": "n",
+        "headers": [
+          "vc"
+        ],
+        "flags": "R"
+      },
+      {
+        "key": "total",
+        "type": "n",
+        "headers": [
+          "total"
+        ],
+        "flags": "R"
+      }
+    ]
+  }
+}

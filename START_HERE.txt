@@ -1,0 +1,9 @@
+Hospital Analytics Dashboard (offline)
+
+1. Double-click Dashboard.html (opens in Microsoft Edge or Google Chrome).
+2. Click "Select Reports Folder" and choose the folder with the downloaded hospital reports.
+   (Choose a sub-folder - not the Downloads/Documents/Desktop folder itself.)
+3. Each day add new report files to that folder and click "Refresh Dashboard".
+
+No installation, no internet, no administrator rights needed. No data leaves this computer.
+See USER_MANUAL.md and TROUBLESHOOTING.md for details.

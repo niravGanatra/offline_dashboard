@@ -1,0 +1,10 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# Never commit hospital data exports
+*.xls
+*.xlsx
+*.csv

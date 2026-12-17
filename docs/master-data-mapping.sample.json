@@ -1,0 +1,33 @@
+{
+  "kind": "mh-master-data",
+  "version": 1,
+  "aliases": {
+    "consultant": {
+      "SANDYA NAYAK": "SANDHYA NAYAK"
+    },
+    "department": {},
+    "payer": {
+      "CORPORATE": "Corporates"
+    },
+    "referral": {},
+    "serviceLine": {},
+    "patientCategory": {}
+  },
+  "rejected": {
+    "consultant": [
+      "NITIN S SHETTY||SHILPA SHETTY"
+    ],
+    "department": [],
+    "payer": [],
+    "referral": [],
+    "serviceLine": [],
+    "patientCategory": []
+  },
+  "classes": {
+    "CARDIOLOGY": {
+      "speciality": "Cardiac Sciences",
+      "serviceLine": "Medical"
+    }
+  },
+  "threshold": 0.86
+}
